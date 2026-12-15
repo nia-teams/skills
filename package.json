@@ -1,0 +1,13 @@
+{
+  "name": "nia-teams-skills",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "test": "node --test scripts/*.test.mjs"
+  },
+  "devDependencies": {
+    "yaml": "^2.8.1"
+  }
+}
