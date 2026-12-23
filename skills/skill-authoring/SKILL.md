@@ -17,7 +17,7 @@ description: 创建、修改或评审 skill 时使用。当需要把私有经验
 ```yaml
 ---
 title: 面向人的文档标题
-name: skill-name          # 与目录名一致
+name: skill-name  # 与目录名一致
 description: 索引注册、市场展示与语义召回用
 ---
 ```
